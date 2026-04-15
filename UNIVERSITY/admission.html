@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Information</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">University of Management and Technology</a>
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admission Content -->
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Admission Process</h2>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="box text-start h-100">
+                    <h4>Criteria</h4>
+                    <ul>
+                        <li>Must hold a valid high school diploma or equivalent.</li>
+                        <li>Minimum grade average requirements vary by program.</li>
+                        <li>English proficiency test (for international students).</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="box text-start h-100">
+                    <h4>Important Dates</h4>
+                    <ul>
+                        <li><strong>Fall Intake:</strong> Application closes August 1st</li>
+                        <li><strong>Spring Intake:</strong> Application closes December 1st</li>
+                        <li><strong>Orientation:</strong> 1 week before classes begin</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h4>Fee Structure</h4>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped mt-3">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Title</th>
+                            <th>Degree</th>
+                            <th>Duration</th>
+                            <th>Fee (PKR)</th>
+                            <th>Program Type</th>
+                            <th>Degree Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>BS Computer Science</td><td>BSCS</td><td>4 years</td><td>2,090,000</td><td>Morning</td><td>Undergraduate Programs</td></tr>
+                        <tr><td>BS Data Science</td><td>BSDS</td><td>4 Years</td><td>1,690,000</td><td>Morning</td><td>Undergraduate Programs</td></tr>
+                        <tr><td>BS Artificial Intelligence</td><td>BSAI</td><td>4 years</td><td>1,890,000</td><td>Morning</td><td>Undergraduate Programs</td></tr>
+                        <tr><td>BS Information Technology / Informatics</td><td>BSIT</td><td>4 years</td><td>1,690,000</td><td>Morning</td><td>Undergraduate Programs</td></tr>
+                        <tr><td>BS Cyber Security</td><td>BS CySec</td><td>4 Years</td><td>1,690,000</td><td>Morning</td><td>Undergraduate Programs</td></tr>
+                        <tr><td>MS Computer Science (Weekend)</td><td>MSCS</td><td>2 Years</td><td>690,000</td><td>Weekend</td><td>Graduate Programs</td></tr>
+                        <tr><td>MS Artificial Intelligence (Weekend)</td><td>MSAI</td><td>2 Years</td><td>690,000</td><td>Weekend</td><td>Graduate Programs</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Application Form Section -->
+        <div class="mt-5 mb-5 box text-start">
+            <h4 class="text-primary mb-3">Apply & Book Interview</h4>
+            <p class="text-muted mb-4">Please fill out this form to submit your application and book an interview slot.</p>
+            <form action="#" method="get">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="fullName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Your name" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@email.com" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="Your phone number" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="program" class="form-label">Program of Interest</label>
+                        <select class="form-select" id="program" required>
+                            <option value="">Choose a program...</option>
+                            <option value="BSCS">BS Computer Science</option>
+                            <option value="BSDS">BS Data Science</option>
+                            <option value="BSAI">BS Artificial Intelligence</option>
+                            <option value="BSI">BS Informatics</option>
+                            <option value="BSCySec">BS Cyber Security</option>
+                            <option value="MSCS">MS Computer Science</option>
+                            <option value="MSAI">MS Artificial Intelligence</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="date" class="form-label">Preferred Interview Date</label>
+                    <input type="date" class="form-control" id="date" required>
+                </div>
+                <button type="submit" class="btn btn-primary mt-3">Submit Application</button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 University of Management and Technology. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
